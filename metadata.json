@@ -1,0 +1,9 @@
+
+{
+  "name": "Fashion Dhara - Premium Fashion & Trends",
+  "description": "Exquisite premium fashion and accessories. Shop the latest trends with our AI fashion assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
